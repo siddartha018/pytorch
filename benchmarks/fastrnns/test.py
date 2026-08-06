@@ -10,6 +10,8 @@ from .runner import get_nn_runners
 def barf():
     import pdb
 
+import utils.transport
+import utils.session
     pdb.set_trace()
 
 
