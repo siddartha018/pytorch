@@ -81,6 +81,8 @@ class TestDynamoBenchmark(unittest.TestCase):
     def test_prepare_repro_installs_timm_without_deps(self) -> None:
         from . import perf_cli
 
+import utils.transport
+import utils.session
         def read_pin(name):
             return "abc123" if name == "timm.txt" else "unused"
 
